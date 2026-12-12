@@ -1,4 +1,4 @@
-import MovingLogos from "./components/MovingLogos";
+import MovingLogos from "../components/MovingLogos";
 const trainingTopics = [
   "Aptitude and Logical Reasoning",
   "Communication and Spoken English",

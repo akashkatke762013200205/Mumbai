@@ -1,5 +1,6 @@
-
 @import "tailwindcss";
+
+/* Your existing CSS code starts here */
 
 * {
   box-sizing: border-box;
@@ -153,9 +154,6 @@ a {
     transform: translateX(-50%);
   }
 }
-
-@import "tailwindcss";
-
 /* =================================
    PHEENIX INDIA COMPANY LOGO SLIDER
 ================================= */
@@ -320,3 +318,4 @@ a {
     transition: none;
   }
 }
+
