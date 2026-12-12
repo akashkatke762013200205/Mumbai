@@ -1,0 +1,322 @@
+
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #0a0a0a;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* PHEENIX INDIA - MOVING LOGOS */
+
+.logo-marquee {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 6%,
+    black 94%,
+    transparent
+  );
+}
+
+.logo-track {
+  display: flex;
+  width: max-content;
+  animation: pheenixLogoScroll 45s linear infinite;
+}
+
+.logo-group {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding-right: 30px;
+}
+
+.logo-card {
+  width: 190px;
+  height: 115px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #edf0f3;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+  transition: all 0.3s ease;
+}
+
+.logo-card:hover {
+  transform: translateY(-7px);
+  border-color: #ff7043;
+  box-shadow: 0 12px 28px rgba(255, 112, 67, 0.13);
+}
+
+.logo-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.logo-card:hover img {
+  transform: scale(1.06);
+}
+
+.logo-marquee:hover .logo-track {
+  animation-play-state: paused;
+}
+
+@keyframes pheenixLogoScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 768px) {
+  .logo-card {
+    width: 145px;
+    height: 90px;
+    padding: 15px;
+  }
+
+  .logo-group {
+    gap: 18px;
+    padding-right: 18px;
+  }
+
+  .logo-track {
+    animation-duration: 35s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-track {
+    animation: none;
+  }
+}
+@keyframes logo-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-logo-scroll {
+  animation: logo-scroll 35s linear infinite;
+}
+.logo-marquee {
+  width: 100%;
+  overflow: hidden;
+}
+
+.logo-track {
+  display: flex;
+  width: max-content;
+  animation: logo-scroll 40s linear infinite;
+}
+
+.logo-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes logo-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@import "tailwindcss";
+
+/* =================================
+   PHEENIX INDIA COMPANY LOGO SLIDER
+================================= */
+
+.company-section {
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  padding: 70px 0;
+}
+
+.company-heading {
+  text-align: center;
+  padding: 0 20px;
+  margin-bottom: 45px;
+}
+
+.company-subtitle {
+  color: #ff2800;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.company-heading h2 {
+  color: #111827;
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.company-heading h2 span {
+  color: #ff2800;
+}
+
+.company-description {
+  max-width: 650px;
+  margin: 15px auto 0;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* SLIDER */
+
+.logo-marquee {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  padding: 20px 0;
+}
+
+.logo-track {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  animation: company-logo-scroll 45s linear infinite;
+  will-change: transform;
+}
+
+.logo-group {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+}
+
+/* LOGO SIZE */
+
+.logo-item {
+  width: 260px;
+  height: 170px;
+  margin: 0 25px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* PRESERVE ORIGINAL IMAGE PROPORTIONS */
+
+.company-logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.35s ease;
+}
+
+/* HOVER EFFECT */
+
+.logo-item:hover .company-logo {
+  transform: scale(1.18);
+}
+
+/* PAUSE ON HOVER */
+
+.logo-marquee:hover .logo-track {
+  animation-play-state: paused;
+}
+
+/* CONTINUOUS MOVEMENT */
+
+@keyframes company-logo-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .logo-item {
+    width: 210px;
+    height: 145px;
+    margin: 0 20px;
+  }
+
+  .logo-track {
+    animation-duration: 40s;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 640px) {
+  .company-section {
+    padding: 45px 0;
+  }
+
+  .company-heading {
+    margin-bottom: 25px;
+  }
+
+  .company-description {
+    font-size: 13px;
+  }
+
+  .logo-item {
+    width: 165px;
+    height: 115px;
+    margin: 0 14px;
+  }
+
+  .logo-track {
+    animation-duration: 32s;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-track {
+    animation: none;
+  }
+
+  .company-logo {
+    transition: none;
+  }
+}
